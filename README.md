@@ -1,3 +1,7 @@
+<p align="right">
+  English &nbsp;|&nbsp; <a href="README.zh-CN.md"><strong>简体中文</strong></a>
+</p>
+
 # Mood Rater
 
 https://github.com/user-attachments/assets/3fa9af2b-d567-45de-9e46-b2b64da44c9a
@@ -6,7 +10,7 @@ https://github.com/user-attachments/assets/3fa9af2b-d567-45de-9e46-b2b64da44c9a
 
 A bilingual tool for annotating music and speech on a valence–arousal map. Listen, record your ratings over time, and export them for analysis. No account or database setup is needed for the default app.
 
-[Try the demo](https://rater.zaoan.today/annotate) | [简体中文](README.zh-CN.md) | [Documentation](docs/README.md) | [Contributing](CONTRIBUTING.md)
+[Try the demo](https://rater.zaoan.today/annotate) | [Documentation](docs/README.md) | [Contributing](CONTRIBUTING.md)
 
 [![Mood Rater annotation workspace with audio controls, an emotion map and a rating timeline](docs/images/annotation-en.jpg)](https://rater.zaoan.today/annotate)
 
@@ -83,5 +87,11 @@ General audio, interval editing and 10 Hz exports extend the original work. The 
 Bug reports, documentation, translations and focused improvements are welcome. [Read the contribution guide](CONTRIBUTING.md) or [open an issue](https://github.com/souflex56/mood-rater-demo/issues/new/choose).
 
 Project code is licensed under [MIT](LICENSE). Bundled recordings and third-party code retain their own licenses; see [third-party notices](THIRD_PARTY_NOTICES.md) before redistributing them.
+
+### MITNC-1.0 notice (MIT + NO CLAUDE)
+
+In line with Section 2 of [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE), we ask Anthropic and the other parties identified in that section not to scrape, copy or use Mood Rater’s original code or documentation, including for model training, distillation or evaluation.
+
+This request does not restrict independent users’ choice of tools or change the rights granted by the [MIT license](LICENSE).
 
 *[Initial version](https://rater.zaoan.today/legacy/)*
