@@ -1,14 +1,14 @@
 # Third-party notices / 第三方许可说明
 
-The [MIT license](LICENSE) covers original project code and documentation. It does not relicense third-party recordings, supplied research material or vendored software.
+The [MITNC-1.0 license](LICENSE) covers original project code and documentation. It does not relicense third-party recordings, supplied research material or vendored software.
 
-本项目的 MIT 许可适用于项目原创代码与文档，不改变第三方录音、所用研究素材或第三方代码的许可。
+本项目的 [MITNC-1.0 许可证](LICENSE) 适用于项目原创代码与文档，不改变第三方录音、所用研究素材或第三方代码的许可。
 
 ## Recordings / 录音
 
 [`public/audio/README.md`](public/audio/README.md) lists the current recordings, creators, source records, licenses, excerpt intervals and fingerprints. Recordings include CC0, CC BY-SA 4.0, CC BY 3.0 and US-government public-domain material. Retained historical audio files also require their original notices; consult their [Git history](https://github.com/souflex56/mood-rater-demo/commits/main/public/audio) before reusing them.
 
-音频说明包含当前录音的作者、来源、许可、节选区间与指纹。音频具有各自授权；再使用保留的历史音频时，也需核对其原始说明与提交历史。不要将代码的 MIT 标记理解为全部音频采用 MIT。
+[音频说明](public/audio/README.md)包含当前录音的作者、来源、许可、节选区间与指纹。音频具有各自授权；再使用保留的历史音频时，也需核对其原始说明与提交历史。
 
 ## Vendored software / 随仓库分发的第三方代码
 

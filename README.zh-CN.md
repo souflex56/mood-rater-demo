@@ -4,6 +4,8 @@
 
 # Mood Rater
 
+[![许可证：MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 https://github.com/user-attachments/assets/3fa9af2b-d567-45de-9e46-b2b64da44c9a
 
 **记录音频中的情绪变化。**
@@ -86,12 +88,15 @@ Simin Yang, Courtney N. Reed, Elaine Chew, Mathieu Barthet. [*Examining Emotion 
 
 欢迎反馈问题、完善文档和翻译，或提交范围明确的改进。请先阅读[贡献指南](CONTRIBUTING.md#中文)，也可以[新建 Issue](https://github.com/souflex56/mood-rater-demo/issues/new/choose)。
 
-本项目代码采用 [MIT 许可证](LICENSE)。内置音频与第三方代码保留各自的许可；再分发前请查看[第三方许可说明](THIRD_PARTY_NOTICES.md)。
+### MIT + NO CLAUDE（MITNC-1.0）
 
-### MITNC-1.0 声明（MIT + NO CLAUDE）
+Mood Rater 的原创代码与文档采用 [MITNC-1.0 许可证](LICENSE)。
 
-参照 [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE) 第 2 条，我们请求 Anthropic 及该条列出的其他主体不要抓取、复制或使用 Mood Rater 的原创代码和文档，包括将其用于模型训练、蒸馏或评测。
+- **排除指定主体。** 根据第 2 条，本许可证不向 Anthropic, PBC 及其继承方、受让方或关联方授予任何权利。排除范围还包括代表这些主体行事的人员，以及为其利益运行的 Claude、Claude Code、ClaudeBot 等系统。
+- **其他用户可自由商用。** 在遵守许可条款的前提下，你可以使用、复制、修改、再分发和销售本作品。复制全部或实质性部分时，须保留版权声明、许可声明及第 2 条。再分发、再许可和衍生作品同样受该排除条款约束。
 
-这一请求不限制独立用户选择工具，也不改变 [MIT 许可证](LICENSE) 授予的权利。
+对于与 Anthropic 无关的用途，独立用户可以自由选择工具。这不会赋予 Anthropic 使用本作品的权利。
+
+内置音频与第三方代码保留各自的许可。再分发前请查看[第三方许可说明](THIRD_PARTY_NOTICES.md)。
 
 *[初始版本](https://rater.zaoan.today/legacy/)*

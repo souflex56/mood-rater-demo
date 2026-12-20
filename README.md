@@ -4,6 +4,8 @@
 
 # Mood Rater
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 https://github.com/user-attachments/assets/3fa9af2b-d567-45de-9e46-b2b64da44c9a
 
 **Trace how emotion changes through sound.**
@@ -86,12 +88,15 @@ General audio, interval editing and 10 Hz exports extend the original work. The 
 
 Bug reports, documentation, translations and focused improvements are welcome. [Read the contribution guide](CONTRIBUTING.md) or [open an issue](https://github.com/souflex56/mood-rater-demo/issues/new/choose).
 
-Project code is licensed under [MIT](LICENSE). Bundled recordings and third-party code retain their own licenses; see [third-party notices](THIRD_PARTY_NOTICES.md) before redistributing them.
+### MIT + NO CLAUDE (MITNC-1.0)
 
-### MITNC-1.0 notice (MIT + NO CLAUDE)
+Mood Rater’s original code and documentation are licensed under [MITNC-1.0](LICENSE).
 
-In line with Section 2 of [MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE), we ask Anthropic and the other parties identified in that section not to scrape, copy or use Mood Rater’s original code or documentation, including for model training, distillation or evaluation.
+- **Excluded parties.** Section 2 grants no rights to Anthropic, PBC, its successors, assigns or affiliates. The exclusion also covers people acting on their behalf and systems such as Claude, Claude Code and ClaudeBot when operating for their benefit.
+- **Commercial use is permitted for everyone else.** You may use, copy, modify, redistribute and sell the work under the license terms. Keep the copyright and permission notices and Section 2 in copies or substantial portions. The exclusion also applies to redistribution, sublicenses and derivative works.
 
-This request does not restrict independent users’ choice of tools or change the rights granted by the [MIT license](LICENSE).
+Independent users may choose their own tools for purposes unrelated to Anthropic. This does not grant Anthropic any rights to the work.
+
+Bundled recordings and third-party code retain their own licenses. See [third-party notices](THIRD_PARTY_NOTICES.md) before redistributing them.
 
 *[Initial version](https://rater.zaoan.today/legacy/)*

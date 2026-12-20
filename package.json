@@ -74,7 +74,7 @@
     }
   },
   "description": "Bilingual audio emotion annotation with local drafts and JSON/CSV exports.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/souflex56/mood-rater-demo.git"
