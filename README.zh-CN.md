@@ -1,5 +1,7 @@
 # Mood Rater
 
+https://github.com/user-attachments/assets/3fa9af2b-d567-45de-9e46-b2b64da44c9a
+
 **记录音频中的情绪变化。**
 
 在聆听音乐或人声时，通过愉悦度–唤醒度坐标记录情绪随时间的变化，并导出数据用于分析。支持中英双语，默认使用无需账号或数据库配置。

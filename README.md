@@ -1,5 +1,7 @@
 # Mood Rater
 
+https://github.com/user-attachments/assets/3fa9af2b-d567-45de-9e46-b2b64da44c9a
+
 **Trace how emotion changes through sound.**
 
 A bilingual tool for annotating music and speech on a valence–arousal map. Listen, record your ratings over time, and export them for analysis. No account or database setup is needed for the default app.
